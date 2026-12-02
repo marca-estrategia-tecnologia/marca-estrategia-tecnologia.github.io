@@ -716,6 +716,7 @@ function listarApps(caixaApps){
 
 /* ---------- entrar uma vez só: passe de uso único para abrir outro app ---------- */
 function abrirApp(url, app){
+  url = String(url || "").replace("gestao-marketing-e-producao.github.io", "marketing-gestao-e-producao.github.io"); /* endereço novo do MGP */
   var janela = window.open("about:blank", "_blank");
   var ir = function(destino){ if(janela){ try{ janela.opener = null; }catch(e){} janela.location.href = destino; } else location.href = destino; };
   var t = ls("token");
